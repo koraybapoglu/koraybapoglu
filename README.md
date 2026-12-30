@@ -1,18 +1,69 @@
-# 💫 About Me:
-🔭 I'm currently working on web development projects using ASP.NET, C#, HTML5, CSS, and JavaScript. <br>Additionally, I'm exploring Object-Oriented Programming (OOP) principles and working with Entity Framework and MSSQL for database integration.<br>🌱"I am currently focusing on backend development with ASP.NET Core MVC."
+<div align="center">
 
+# Koray Bapoğlu
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/koraybapoglu) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/koraybapoglu) 
+**Windows System Administrator · Infrastructure Operations · Linux & DevOps**
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Sever-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-streak-stats.herokuapp.com/?user=koraybapoglu&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=koraybapoglu&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+Building reliable infrastructure through monitoring, automation and continuous learning.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/koraybapoglu)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=koraybapoglu&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+---
+
+## About me
+
+I'm a Windows System Administrator with a focus on enterprise infrastructure, system reliability and operational automation. I work with Windows Server environments, centralized management, monitoring and infrastructure troubleshooting.
+
+Alongside my day-to-day work, I'm developing my Linux and DevOps skills through a hands-on home lab. My goal is to understand infrastructure end to end: from the operating system and networking to containers, Kubernetes and automated operations.
+
+## Infrastructure & operations
+
+| Area | Technologies and focus |
+| :--- | :--- |
+| **Windows infrastructure** | Windows Server, Active Directory, Group Policy, DNS, DFS |
+| **System management** | Microsoft Configuration Manager (MECM / SCCM), WSUS, patch management |
+| **Automation** | PowerShell, scripting, repeatable administrative tasks |
+| **Observability** | Prometheus, Grafana, Windows Exporter, Node Exporter |
+| **Virtualization & home lab** | Proxmox VE, virtual machines, LXC containers |
+| **Linux & cloud-native learning** | Ubuntu, Debian, Docker, K3s, Kubernetes, Ansible |
+
+## Technologies
+
+<p>
+  <img alt="Windows Server" src="https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&amp;logo=microsoft&amp;logoColor=white" />
+  <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&amp;logo=powershell&amp;logoColor=white" />
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black" />
+  <img alt="Proxmox" src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&amp;logo=proxmox&amp;logoColor=white" />
+  <img alt="Prometheus" src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&amp;logo=prometheus&amp;logoColor=white" />
+  <img alt="Grafana" src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&amp;logo=grafana&amp;logoColor=white" />
+</p>
+
+## Currently exploring
+
+<p>
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" />
+  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&amp;logo=kubernetes&amp;logoColor=white" />
+  <img alt="K3s" src="https://img.shields.io/badge/K3s-FFC61C?style=flat-square&amp;logo=k3s&amp;logoColor=black" />
+  <img alt="Ansible" src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&amp;logo=ansible&amp;logoColor=white" />
+  <img alt="OpenShift" src="https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&amp;logo=redhatopenshift&amp;logoColor=white" />
+</p>
+
+- **Kubernetes Home Lab** — building a K3s cluster on Proxmox, exploring workloads, networking, storage and troubleshooting.
+- **Infrastructure as Code & automation** — developing practical skills in Ansible and repeatable infrastructure configuration.
+- **Monitoring & reliability** — improving visibility into Windows and Linux systems with metrics, dashboards and alerts.
+
+## How I learn and work
+
+**Understand → Implement → Verify → Troubleshoot → Document**
+
+I use hands-on experiments, official documentation and technical notes to turn new concepts into practical, repeatable skills. My earlier software development projects remain part of my technical background, while my current focus is systems administration, infrastructure and DevOps.
+
+---
+
+<div align="center">
+
+**Reliable systems. Repeatable processes. Continuous improvement.**
+
+</div>
